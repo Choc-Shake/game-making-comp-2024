@@ -20,13 +20,19 @@ Made by Team St. Marcellinus (Stream 1) at the **2024 Sheridan Game Making Compe
 
 ## 🎬 Demo
 
-<!-- DEMO VIDEO: drag the demo .mp4 onto this line while editing on github.com, or paste a YouTube link here. -->
-
-*Demo video coming soon.*
+<p align="center">
+  <a href="https://immich.ishaan-lab.dev/share/DT4tdQuIWwBiYy-MRArFLmoMAvqrl6zONhZP0VuTZSCccBcgow1tkTMLVnDNYNuOaFo">
+    <img src="assets/demo-thumbnail.jpg" alt="Watch the RPS Showdown demo: holding up the scissors card to the webcam" width="560">
+  </a>
+  <br>
+  <em>Click to watch a short clip of the game reacting to a scissors card held up to the webcam.</em>
+</p>
 
 ## 🎮 About the game
 
-RPS Showdown turns rock-paper-scissors into a pixel-art showdown. The title screen leads to four menus:
+RPS Showdown turns rock-paper-scissors into a pixel-art showdown. Two characters face off across floating platforms, each with a health bar, and you play by holding printed rock, paper and scissors cards up to the webcam. A [Teachable Machine](https://teachablemachine.withgoogle.com/) image model reads which card you're showing.
+
+The title screen leads to four menus:
 
 | Menu | What it's for |
 | --- | --- |
@@ -35,7 +41,7 @@ RPS Showdown turns rock-paper-scissors into a pixel-art showdown. The title scre
 | **Settings** | Adjust the game |
 | **Credits** | The team behind it |
 
-We also made printed rock and scissors cards in red and blue team colours for the table display.
+The cards come in red and blue, one colour for each player.
 
 ## 📁 What's in this repo
 
@@ -43,7 +49,7 @@ We also made printed rock and scissors cards in red and blue team colours for th
 
 ```
 .
-├── assets/                  Photos for this README
+├── assets/                  Photo and demo thumbnail for this README
 └── GameMaking Comp-2024/
     ├── index.html           Loads p5.js, p5play and the sketch
     ├── sketch.js            Game code
@@ -85,6 +91,7 @@ The page loads p5.js and p5play from a CDN, so it needs an internet connection. 
 - [p5.js](https://p5js.org/) for drawing and input
 - [p5play v3](https://p5play.org/) for sprites, tiles and physics
 - [p5.sound](https://p5js.org/reference/#/libraries/p5.sound) for audio
+- [Teachable Machine](https://teachablemachine.withgoogle.com/) for recognizing the cards through the webcam
 
 ## 👥 Team
 
