@@ -67,5 +67,3 @@ function draw() {
   }
   //print(player.collid(floor));
 }
-
-print(player.collides(floor));

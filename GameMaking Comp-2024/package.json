@@ -1,7 +1,7 @@
 {
-	"name": "p5play-template",
+	"name": "rps-showdown",
 	"version": "1.1.9",
-	"description": "Starter code for p5play projects",
+	"description": "RPS Showdown, a 2024 Sheridan Game Making Competition project",
 	"author": "p5play",
 	"license": "CC0",
 	"dependencies": {
