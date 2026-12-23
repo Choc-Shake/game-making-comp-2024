@@ -2,12 +2,13 @@
 
 # ✊ ✋ ✌️ RPS Showdown
 
-**A pixel-art rock-paper-scissors game for the browser, built in p5.js and p5play.**
+**A two-player pixel-art rock-paper-scissors brawler for the browser, built in p5.js and p5play.**
 
 Made by Team St. Marcellinus (Stream 1) at the **2024 Sheridan Game Making Competition**.
 
 ![p5.js](https://img.shields.io/badge/p5.js-ED225D?style=for-the-badge&logo=p5dotjs&logoColor=white)
 ![p5play](https://img.shields.io/badge/p5play_v3-1E90FF?style=for-the-badge)
+![ml5.js](https://img.shields.io/badge/ml5.js-6F42C1?style=for-the-badge)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 </div>
@@ -30,33 +31,42 @@ Made by Team St. Marcellinus (Stream 1) at the **2024 Sheridan Game Making Compe
 
 ## 🎮 About the game
 
-RPS Showdown turns rock-paper-scissors into a pixel-art showdown. Two characters face off across floating platforms, each with a health bar, and you play by holding printed rock, paper and scissors cards up to the webcam. A [Teachable Machine](https://teachablemachine.withgoogle.com/) image model reads which card you're showing.
+RPS Showdown is a two-player pixel-art brawler where rock, paper and scissors are your power-ups. Both players share one keyboard and fight across floating platforms until one health bar runs out.
 
-The title screen leads to four menus:
+- **Brawl:** run, jump, down-slam and punch your opponent. Falling off the map costs health.
+- **Power-ups:** an ability block drops from the sky about every ten seconds. Grab one to get a rock to throw, scissors to dash with, or paper that heals you.
+- **Maps:** fight on grass, desert and snow stages, or play the tutorial map that walks you through the controls.
+- **Webcam cards:** the game watches the webcam with a [Teachable Machine](https://teachablemachine.withgoogle.com/) image model and shows which printed card it sees.
 
-| Menu | What it's for |
-| --- | --- |
-| **Play** | Start a match |
-| **Tutorial** | Learn how a round works |
-| **Settings** | Adjust the game |
-| **Credits** | The team behind it |
+The title screen leads to Play, Tutorial, Settings and Credits.
 
-The cards come in red and blue, one colour for each player.
+### Controls
+
+| Action | Player 1 | Player 2 |
+| --- | --- | --- |
+| Move | A / D | ← / → |
+| Jump | W | ↑ |
+| Down-slam (in the air) | S | ↓ |
+| Punch | C | M |
+| Use power-up | V | N |
 
 ## 📁 What's in this repo
 
-> **Note:** this repo holds the early prototype from the start of the competition: a p5play physics test with a player sprite that runs and jumps across a tile map. The finished RPS Showdown build (menus, pixel art and gameplay) isn't in the repo yet.
-
 ```
 .
-├── assets/                  Photo and demo thumbnail for this README
+├── assets/                     Photo and demo thumbnail for this README
 └── GameMaking Comp-2024/
-    ├── index.html           Loads p5.js, p5play and the sketch
-    ├── sketch.js            Game code
-    ├── p5soundtest.mp3      Sound test clip
-    ├── package.json         Packages for working offline
-    └── jsconfig.json        Editor autocomplete for p5 and p5play
+    ├── index.html              Loads p5.js, p5play, ml5 and the game
+    ├── sketch.js               The game (menus, maps, players, power-ups)
+    ├── assets/                 Character sprites, tiles, power-ups and backgrounds
+    ├── PixelifySans.ttf        Pixel font
+    ├── PermanentMarker.ttf     Marker font
+    ├── fast-8_Bit_Adventure.mp3  Music
+    ├── package.json            Packages for working offline
+    └── jsconfig.json           Editor autocomplete for p5 and p5play
 ```
+
+> **Note:** this is the last saved version of the game, from May 6, 2024. Two files from that save are missing: the Teachable Machine `model/` folder and the character preview image `assets/Boy_Adventure_Pre.png`. The game still runs without them, but the webcam card reading only works once `model/` (with `model.json`, `metadata.json` and `weights.bin`) is added to the game folder.
 
 ## 🚀 Run it locally
 
@@ -74,24 +84,16 @@ The game is a static web page, so any local web server works.
 cd "GameMaking Comp-2024" && python3 -m http.server 5500
 ```
 
-Then open http://localhost:5500 in your browser.
+Then open http://localhost:5500 in your browser and allow webcam access when asked.
 
-The page loads p5.js and p5play from a CDN, so it needs an internet connection. To work offline, run `npm install` in `GameMaking Comp-2024` and switch to the offline script links in `index.html`.
-
-### Controls (prototype)
-
-| Key | Action |
-| --- | --- |
-| ← / → | Move |
-| ↑ | Jump (while on the ground) |
-| ↓ | Drop faster |
+The page loads p5.js, p5play and ml5 from a CDN, so it needs an internet connection.
 
 ## 🛠️ Built with
 
 - [p5.js](https://p5js.org/) for drawing and input
 - [p5play v3](https://p5play.org/) for sprites, tiles and physics
 - [p5.sound](https://p5js.org/reference/#/libraries/p5.sound) for audio
-- [Teachable Machine](https://teachablemachine.withgoogle.com/) for recognizing the cards through the webcam
+- [ml5.js](https://ml5js.org/) and [Teachable Machine](https://teachablemachine.withgoogle.com/) for reading the cards through the webcam
 
 ## 👥 Team
 
