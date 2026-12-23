@@ -97,7 +97,7 @@ The page loads p5.js and p5play from a CDN, so it needs an internet connection. 
 
 **St. Marcellinus, Stream 1**
 
-- Jayden Coutinho
+- Jayden Coutinho ([@jayden-cou](https://github.com/jayden-cou))
 - Ishaan Abraham ([@Choc-Shake](https://github.com/Choc-Shake))
 - Kristen Lai
 
